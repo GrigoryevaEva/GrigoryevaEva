@@ -17,7 +17,6 @@
     <td width="50%" valign="top">
       <a href="https://memento.evagrigoryeva.ru/">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrigoryevaEva/Memento/main/docs/assets/screenshots/sections-dark.png" />
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GrigoryevaEva/Memento/main/docs/assets/screenshots/sections.png" />
           <img alt="Memento — Spaced Repetition Web App" src="https://raw.githubusercontent.com/GrigoryevaEva/Memento/main/docs/assets/screenshots/sections.png" width="100%" />
         </picture>
