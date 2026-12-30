@@ -21,7 +21,7 @@
           <img alt="Memento — Spaced Repetition Web App" src="https://raw.githubusercontent.com/GrigoryevaEva/Memento/main/docs/assets/screenshots/sections.png" width="100%" />
         </picture>
       </a>
-      <h3>🧠 Memento</h3>
+      <h3>Memento</h3>
       <p>
         Spaced repetition web service based on the <strong>Ebbinghaus forgetting curve</strong>.
         12-stage interval model (20 min to 2 years), drag-and-drop sections, global <code>Ctrl+K</code> search, calendar plan, light/dark themes, and instant demo mode.
@@ -38,7 +38,7 @@
       <a href="https://connect.game.evagrigoryeva.ru/">
         <img alt="Connect Four — Browser Game with AI" src="https://raw.githubusercontent.com/GrigoryevaEva/ConnectFourGame/main/docs/screenshots/gameplay-cpu.png" width="100%" />
       </a>
-      <h3>🔴🟡 Connect Four</h3>
+      <h3>Connect Four</h3>
       <p>
         Tactile browser game with PvP and a 3-tier CPU opponent (Hard mode powered by <strong>Minimax + Alpha-Beta pruning</strong>), GSAP drop physics, synthesized <strong>Web Audio API</strong> sound effects, keyboard controls, and 24 automated tests.
       </p>
@@ -60,7 +60,7 @@
         <a href="https://github.com/GrigoryevaEva/VNExplorer">
           <img alt="VN Explorer — Visual Novel Catalog" src="https://raw.githubusercontent.com/GrigoryevaEva/VNExplorer/main/.github/assets/catalog-preview.jpg" width="100%" />
         </a>
-        <h3>📚 VN Explorer</h3>
+        <h3>VNExplorer</h3>
         <p>
           Visual novel discovery &amp; catalog client built on the <strong>VNDB Kana API</strong>.
           Multi-criteria search by title, language, and tags, <strong>IndexedDB</strong> stale-while-revalidate caching, in-flight request deduplication, <strong>Zod</strong> validation, and a local reading list.
